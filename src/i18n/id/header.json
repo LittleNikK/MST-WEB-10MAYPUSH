@@ -1,0 +1,118 @@
+{
+  "menu": {
+    "learn": "Belajar",
+    "build": "Bangun",
+    "community": "Komunitas",
+    "portal": "Portal",
+    "products": "Produk",
+    "usecases": "Kasus Penggunaan"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Solusi",
+    "blockchain_title": "Blockchain",
+
+    "links1": {
+      "blockValidation": "Proses Validasi Blok",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Validator Fraksional Tanpa Kode",
+      "solidity": "Solidity : Bahasa Pemrograman EVM",
+      "transparency": "Transparansi"
+    },
+
+    "links2": {
+      "retail": "Ritel, Perdagangan & Rantai Pasok",
+      "nft": "NFT, Seni & Budaya",
+      "defi": "Keuangan Terdesentralisasi (DeFi)",
+      "enterprise": "Aplikasi Konsumen Perusahaan",
+      "institution": "Institusi & Pasar Modal"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Sumber Daya Pengembang",
+    "title2": "Dukungan & Program",
+    "dev_resources_title": "Sumber Daya Pengembang",
+    "support_programs_title": "Dukungan & Program",
+
+    "links1": {
+      "testnet": "Testnet",
+      "faucet": "Testnet & Faucet",
+      "docs": "Dokumentasi",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Program Hibah",
+      "forum": "Forum Dukungan Pengembang",
+      "personalSupport": "Dukungan Pengembang yang Dipersonalisasi"
+    }
+  },
+
+  "productsMenu": {
+    "title": "Produk",
+    "featured_title": "Produk Unggulan",
+    "eyebrow": "MST Suite",
+    "cta": "Lihat Produk",
+    "bridgekey_desc": "Penghubung Aset Lintas Rantai",
+    "buddy_desc": "Toolkit Asisten Pengembang",
+    "academy_desc": "Pembelajaran Web3 Edukatif",
+    "bridgekey": "BridgeKey",
+    "buddy": "MST Buddy",
+    "academy": "MasterStroke Academy"
+  },
+
+  "usecasesMenu": {
+    "title": "Kasus Penggunaan",
+    "OCC": "Sertifikat On-Chain",
+    "SCT": "Transparansi Rantai Pasok",
+    "TRE": "Real Estat Ter-tokenisasi",
+    "IA": "Otomatisasi Asuransi",
+    "NFTT": "Tiketing NFT",
+    "CCT": "Pelacakan Kredit Karbon",
+    "CD": "Amal & Donasi",
+    "DSP": "Platform Sosial Terdesentralisasi",
+    "DV": "Pemungutan Suara Terdesentralisasi",
+    "DAE": "Bursa Aset Digital",
+    "DIK": "Identitas Digital KYC",
+    "EC": "Kredensial Pendidikan",
+    "EWA": "Otomatisasi Workflow Perusahaan",
+    "FM": "Pasar Freelance",
+    "GAO": "Kepemilikan Aset Gaming",
+    "GCT": "Tokenisasi Komoditas Emas",
+    "HR": "Catatan Kesehatan",
+    "LR": "Catatan Tanah",
+    "LRW": "Hadiah Loyalitas"
+  },
+
+  "communityMenu": {
+    "title1": "Komunitas & Keterlibatan",
+    "title2": "Berita & Peluang",
+
+    "links1": {
+      "hub": "Pusat Komunitas",
+      "ambassador": "Program Duta",
+      "teamPartners": "Tim & Mitra"
+    },
+
+    "links2": {
+      "about": "Tentang Kami",
+      "research": "Program Riset",
+      "blogs": "Blog"
+    }
+  },
+
+  "highlights": {
+    "heading": "Sorotan",
+    "latestTweet": "Tweet Terbaru"
+  },
+
+  "language": {
+    "label": "Bahasa",
+    "en": "Inggris",
+    "hi": "Hindi",
+    "id": "Indonesia",
+    "dv": "Dhivehi"
+  }
+}

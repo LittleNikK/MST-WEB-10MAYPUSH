@@ -1,0 +1,82 @@
+{
+  "menu": {
+    "community": {
+      "title": "Komunitas",
+      "items": [
+        "Pusat Komunitas",
+        "Transparansi",
+        "Tim & Mitra",
+        "Tentang Kami",
+        "Kebijakan KYC",
+        "Kebijakan AML",
+        "Program Riset",
+        "Blog",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Solusi",
+      "items": [
+        "Ritel, Perdagangan & Rantai Pasok",
+        "NFT, Seni & Budaya",
+        "Keuangan Terdesentralisasi (DeFi)",
+        "Aplikasi Konsumen Perusahaan",
+        "Institusi & Pasar Modal"
+      ]
+    },
+    "build": {
+      "title": "Bangun",
+      "items": [
+        "Hubungi Kami",
+        "Testnet & Faucet",
+        "Dokumentasi",
+        "MST Explorer",
+        "Program Hibah",
+        "Forum Dukungan Pengembang",
+        "Dukungan Pengembang yang Dipersonalisasi",
+        "Mitra"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Berlangganan buletin MST Blockchain untuk berita terbaru, pembaruan, dan wawasan.",
+    "placeholder": "Alamat Email",
+    "checkbox": "Saya setuju untuk menerima komunikasi pemasaran dari MST Blockchain."
+  },
+
+  "footerLinks": {
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat dan Ketentuan",
+    "cancellation": "Pembatalan & Pengembalian Dana",
+    "kyc": "Kebijakan KYC",
+    "aml": "Kebijakan AML"
+  },
+  "brand": {
+    "desc": "Kemurnian struktural dalam arsitektur terdesentralisasi. Dibangun untuk internet berperforma tinggi."
+  },
+  "links": {
+    "validators": "Validasi",
+    "grants": "Hibah",
+    "dev_support": "Forum Dukungan Pengembang",
+    "events": "Acara",
+    "support": "Dukungan",
+    "about": "Tentang Kami",
+    "contact": "Hubungi Kami",
+    "docs": "Dokumentasi",
+    "careers": "Karir",
+    "submit": "Kirim"
+  },
+  "orbits": {
+    "use_cases": "Kasus Penggunaan",
+    "active_nodes": "9+ Node Aktif",
+    "posa": "Konsensus PoSA"
+  },
+  "copyright": "© 2024 Protokol MST. Hak cipta dilindungi undang-undang. Kemurnian struktural adalah standar kami.",
+
+  "UseCase_Title_01": "Sertifikat On-Chain",
+  "UseCase_Title_10": "Transparansi Rantai Pasok",
+  "UseCase_Title_03": "Real Estat Ter-tokenisasi",
+  "UseCase_Title_14": "Otomatisasi Asuransi",
+  "UseCase_Title_02": "Tiketing NFT"
+}

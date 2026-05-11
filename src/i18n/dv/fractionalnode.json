@@ -1,0 +1,111 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST ބްލޮކްޗެއިންގެ ބައެއް މިލްކުކުރައްވާ",
+      "descriptionLines1": "ނޯޑެއްގެ ބައެއް މިލްކުކުރައްވައިގެން ވެލިޑޭޓަރ ރިވޯޑްސް ހޯއްދަވަން ފަށްޓަވާ",
+      "descriptionLines2": "— އެއްވެސް ހާޑްވެއަރ އެއް ނުވަތަ ކޯޑިންގް އެއް ބޭނުމެއް ނުވާނެއެވެ.",
+      "cta": "މިހާރު ގަންނަވާ"
+    },
+    "rewardsSection": {
+      "titleLines1": "ސައިން-އަޕް އިން ފެށިގެން",
+      "titleLines2": "ރިވޯޑްސް އާ ހަމައަށް",
+      "steps": [
+        {
+          "id": "1",
+          "title": "އެކައުންޓް ހައްދަވާ",
+          "description": "ޕޯޓަލްގައި ސައިން އަޕްވެ، KYC ޔަގީންކުރުން ފުރިހަމަ ކުރައްވާ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "ފައިސާ ދައްކަވާ",
+          "description": "ތިޔަބޭފުޅާ ބޭނުންވާ ފައިސާއަކުން ރައްކާތެރިކަމާއެކު ފައިސާ ދައްކަވާ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "ފްރެކްޝަން މިލްކުކުރައްވާ",
+          "description": "މިލްކުވެރިކަން ކަށަވަރުވުމާއެކު އޮން-ޗޭން ރިވޯޑްސް ލިބެން ފަށާނެއެވެ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+    "whyFractionalSection": {
+      "titleLines1": "ފްރެކްޝަނަލް ވެލިޑޭޓަރަކަށް",
+      "titleLines2": "ވާންވީ ކީއްވެ؟",
+      "features": [
+        {
+          "text": "އަގުބޮޑު ހާޑްވެއަރ ނުވަތަ 24 ގަޑިއިރު މަސައްކަތްކުރާނެ މީހަކު ބޭނުމެއް ނުވާނެއެވެ.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކުޑަކޮށް ފަށްޓަވާ — އެންމެ 1 ފްރެކްޝަންވެސް ގަނެވޭނެއެވެ.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ހާމަކަން ބޮޑު ގޮތެއްގައި ރިވޯޑްސް ބެހިގެންދާ އޮން-ޗޭން މިލްކުވެރިކަމެއް.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކޮންމެ ބްލޮކަކަށް ލިބޭ 200 MST ރިވޯޑްގެ ބައެއް ހޯއްދަވާ.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "ހާމަކަން ބޮޑު ގޮތެއްގައި ރިވޯޑްސް ބެހިގެންދާ އޮން-ޗޭން މިލްކުވެރިކަމެއް.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކުޑަކޮށް ފަށްޓަވާ — އެންމެ 1 ފްރެކްޝަންވެސް ގަނެވޭނެއެވެ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ހާމަކަން ބޮޑު ގޮތެއްގައި ރިވޯޑްސް ބެހިގެންދާ އޮން-ޗޭން މިލްކުވެރިކަމެއް.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ކޮންމެ ބްލޮކަކަށް ލިބޭ 200 MST ރިވޯޑްގެ ބައެއް ހޯއްދަވާ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "ޓެކްނިކަލް އުނދަގޫތަކާ ނުލައި",
+      "titleLine2": "ބްލޮކްޗެއިން ރިވޯޑްސް",
+      "point1": {
+        "text": "ކޮމާންޑް ލައިން ނުވަތަ އުނދަގޫ ސޮފްޓްވެއަރތައް ބޭނުމެއް ނުވާނެއެވެ."
+      },
+      "point2": {
+        "text": "ފަސޭހަ",
+        "highlight": "ވެބް ޑޭޝްބޯޑެއް މެދުވެރިކޮށް"
+      },
+      "point3": {
+        "text": "ވެލިޑޭޓަރުގެ މަސައްކަތާއި، ރިވޯޑްސް ވަގުތުން ބައްލަވާލެއްވޭނެއެވެ."
+      }
+    },
+    "secureFractionSection": {
+      "titleLine1": "މިއަދު ތިޔަބޭފުޅާގެ ފްރެކްޝަން",
+      "titleLine2": "ކަށަވަރުކުރައްވާ",
+      "descriptionLine1": "ވެލިޑޭޓަރ ނޯޑް ފްރެކްޝަންތައް ހުރީ ހުސްވަމުންނެވެ. ހުސްވުމުން، ރިވޯޑްސް",
+      "descriptionLine2": "ބެހިގެންދާނީ މިލްކުވެރިންގެ މެދުގައެވެ — މިއީ ދާއިމީކޮށް ރެކޯޑް ކުރެވޭނެ އެއްޗެކެވެ.",
+      "buttonText": "މިހާރު ގަންނަވާ"
+    }
+  }
+}
